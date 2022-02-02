@@ -1,5 +1,3 @@
-# Dev Meeting Notes
-
 ## 2022-02-02
 - [ ] Jason organizing and abstracting templates and parts according to the latest block theme standards:
     -  [ ] Abstract parts out and create sub-templates only when need is obvious (logo display differences between campus home and subsites)
