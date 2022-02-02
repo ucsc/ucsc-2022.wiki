@@ -28,7 +28,7 @@
 
 ## 2022-01-26
 - [ ] Deployment strategy
-- Patterns workflow: how do we create/customize patterns for the block editor interface
+- [ ] Patterns workflow: how do we create/customize patterns for the block editor interface
 - [ ] Sample content (in a WordPress.xml file)
 - [ ] Individual block theming workflow
 - [ ] Capturing feedback from team and from users (web form -> GH issues AND structured issue creation)
