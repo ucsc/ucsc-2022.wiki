@@ -1,22 +1,8 @@
 # Dev Meeting Notes
 
-## Project Milestones
-
-The [official UCSC WordPress theme][2]. It will work with the forthcoming [WordPress block theming system][1] and the block editor, giving campus web authors new capabilities to manage content on their sites.
-- [ ] **b.1** contains all of the **global** regions of the current WCMS sites (2/4/2022)
-	- [X] Global header with logo, search, and utility links
-	- [X] Global footer with fixed campus info and custom per-site links
-	- [X] Site title and main nav region
-	- [ ] Can be downloaded and installed by users
-- [ ] **b.2** has all of the base styles configured (2/11/2022)
-- [ ] **b.3** has all core blocks styled and working; *ready for users* (3/4/2022)
-- [ ] **b.4** has UCSC custom blocks styled and working; incorporates feedback from users (3/31/2022)
-- [ ] **b.5** sets *site editor* permissions appropriately; incorporates feedback from users
-
-
 ## 2022-02-02
-- [ ] Jason organizing and abstracting templates and parts according to the latest block theme standards
-    -  [ ] Abtract parts out and create sub-templates only when need is obvious (logo display differences between campus home and subsites)
+- [ ] Jason organizing and abstracting templates and parts according to the latest block theme standards:
+    -  [ ] Abstract parts out and create sub-templates only when need is obvious (logo display differences between campus home and subsites)
     - [ ] Name template abstractions for widest use case
         - ✅ `header-subsite.html` rather than 
         - 🛑 `header-department.html`
@@ -29,14 +15,16 @@ The [official UCSC WordPress theme][2]. It will work with the forthcoming [WordP
     - Save the release (Slack will be notified 🎉)
 
 ## 2022-01-31
-- [ ] Pull content creation functions from theme and include a wordpress.xml file _along with_ the theme that creates a couple of pages, posts and menus, and puts them in the correct spots in the theme. Treat this as a first-run experience for new theme users.
+- [ ] **Pull content creation functions from theme**
+    - [ ] Include a `wordpress.xml` file _along with_ the theme that creates a couple of pages, posts, and menus, and puts them in the correct spots in the theme.
+    - [ ] Treat this as a first-run experience for new theme users who may or may not be in CampusPress.
 
 ## 2022-01-28
-- Automatic page "About this theme"
+- [X] Automatic page "About this theme" (We're changing this)
 - [X] Shove footer to bottom
 - [X] Remove title from home page template
-- [ ] Gap in some flexed objects
-- Walk through the front versus back end CSS.
+- [ ] Gap in some flexed objects (menus in global header)
+- [ ] Walk through the front versus back end CSS.
 
 ## 2022-01-26
 - [ ] Deployment strategy
@@ -54,5 +42,4 @@ The [official UCSC WordPress theme][2]. It will work with the forthcoming [WordP
   5. Login (`admin:password`) and navigate to <http://localhost:8888/wp-admin/import.php>
 
 ## 2022-01-18
-- Whether or not to have specific home page template?
-  - Not yet, but can do if it seems necessary
+- Whether or not to have specific home page template? Not yet, but can do if it seems necessary
