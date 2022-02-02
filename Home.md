@@ -1,4 +1,4 @@
-We track meeting notes here. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
+Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
 ## 2022-02-02
 - [ ] Jason organizing and abstracting templates and parts according to the latest block theme standards:
