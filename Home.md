@@ -1,5 +1,8 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## 2022-02-04
+- Release betas with standard-version: `standard-version --release-as 1.0.0-beta.X`
+
 ## 2022-02-02
 - [x] Jason organizing and abstracting templates and parts according to the latest block theme standards:
     -  [x] Abstract parts out and create sub-templates only when need is obvious (logo display differences between campus home and subsites)
