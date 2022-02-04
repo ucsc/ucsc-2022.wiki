@@ -1,7 +1,16 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
 ## 2022-02-04
-- Release betas with standard-version: `standard-version --release-as 1.0.0-beta.X`
+
+### Notes
+- Release betas with standard-version: `standard-version --release-as 1.0.0-beta.V` where 'V' is the beta number.
+- Refactored the header files to pull out the campus page top region into a separate template part.
+- Jason found an official way™ 😆 for [modifying block output in PHP before it is rendered](https://wpseek.com/function/render_block_core_site_title/). 
+
+### Tasks
+- [ ] The other header template parts can also be refactored to remove redundant parts
+- [ ] Need a build script to create the installable theme folder 
+
 
 ## 2022-02-02
 - [x] Jason organizing and abstracting templates and parts according to the latest block theme standards:
