@@ -1,9 +1,9 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
 ## 2022-02-02
-- [ ] Jason organizing and abstracting templates and parts according to the latest block theme standards:
-    -  [ ] Abstract parts out and create sub-templates only when need is obvious (logo display differences between campus home and subsites)
-    - [ ] Name template abstractions for widest use case
+- [x] Jason organizing and abstracting templates and parts according to the latest block theme standards:
+    -  [x] Abstract parts out and create sub-templates only when need is obvious (logo display differences between campus home and subsites)
+    - [x] Name template abstractions for widest use case
         - ✅ `header-subsite.html` rather than 
         - 🛑 `header-department.html`
 - [ ] First release on 2022-02-04
