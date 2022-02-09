@@ -1,5 +1,11 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## 2022-02-07
+
+### Notes
+- We've entered a re-factoring stage. Important to clean up in prep for the next phase.
+- Focus on sass files, templates, and linting sass, PHP, and HTML files.
+
 ## 2022-02-04
 
 ### Notes
@@ -18,7 +24,7 @@ Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/t
     - [x] Name template abstractions for widest use case
         - ✅ `header-subsite.html` rather than 
         - 🛑 `header-department.html`
-- [ ] First release on 2022-02-04
+- [x] First release on 2022-02-04
 - Theme release process:
     - `standard-version` locally to bump version and create/update the CHANGELOG
     - Create a zipped folder of the built theme files for WordPress users to download
