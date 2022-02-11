@@ -2,7 +2,7 @@ Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/t
 
 ## 2022-02-11
 - [ ] Home page templates wrap the site title in an `<h1>` tag. All other page templates wrap the site title in a `<p>` tag.
-  - Why? Because the home page typically doesn't have a discrete `h1`. All other pages do.
+  - Why? Because the home page typically doesn't have a discrete `h1`. All other pages do. Also, you are on the home page, so the site title is a logical `h1` when no other `h1` is on the page.
   - In WCMS, we have the same problem. We opted for site titles *always* being in `<p>` tags. That means only home pages don't have a proper `h1` tag, and all sub pages do.
 
 ## 2022-02-07
