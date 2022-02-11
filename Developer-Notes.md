@@ -4,6 +4,26 @@ A collection of links, code snippets, and documentation of things we've learned 
 - [An Introduction to WordPress Block Themes](https://speckyboy.com/introduction-wordpress-block-themes/)
 - [How to Use The @wordpress/scripts Build Tool with Custom WordPress Blocks](https://javascriptforwp.com/wordpress-scripts-build-tool-tutorial/)
 
+## WordPress/PHP code formatting for VS Code
+
+1. Install [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer)
+2. Install the [WordPress Coding Standards](https://github.com/WordPress/WordPress-Coding-Standards) in a permanent location in your filesystem. PHPCS will need to reference the location.
+3. Add the WPCS path from above ⬆️ to PHPCS's `installed_paths` config setting.
+4. Install [PHPCS extension](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs) for VC Code
+5. Add settings to VS Code (settings.json):
+
+````json
+"phpcs.enable": true,
+"phpcs.executablePath": "/path/to/.composer/vendor/bin/phpcs",
+"phpcs.standard": "WordPress",
+"phpcs.showWarnings": true,
+"phpcs.composerJsonPath": "composer.json",
+````
+
+- https://publishing-project.rivendellweb.net/linting-wordpress-php-code/
+- https://seravo.com/blog/coding-wordpress-in-style-with-phpcs/
+- https://tommcfarlin.com/php-codesniffer/
+
 
 ## Block Patterns
 
