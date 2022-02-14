@@ -3,6 +3,7 @@ A collection of links, code snippets, and documentation of things we've learned 
 ## Helpful Links
 - [An Introduction to WordPress Block Themes](https://speckyboy.com/introduction-wordpress-block-themes/)
 - [How to Use The @wordpress/scripts Build Tool with Custom WordPress Blocks](https://javascriptforwp.com/wordpress-scripts-build-tool-tutorial/)
+- [Core Blocks Reference](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/)
 
 ## WordPress/PHP code formatting for VS Code
 
