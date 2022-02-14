@@ -1,4 +1,4 @@
-- [ ] archives
+- [X] archives
 - [ ] audio
 - [ ] reusable-block
 - [ ] button
