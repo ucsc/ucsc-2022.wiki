@@ -1,8 +1,8 @@
 - [X] archives (RK)
 - [X] audio (RK)
 - [X] reusable-block (RK - custom per user/site; can't be tested)
-- [ ] button
-- [ ] buttons
+- [X] button (RK - training for this is necessary)
+- [X] buttons (RK)
 - [ ] calendar
 - [ ] categories
 - [ ] code
