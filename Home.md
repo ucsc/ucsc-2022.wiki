@@ -1,5 +1,14 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## 2022-02-16
+- [ ] Name the two stylesheets properly for their contexts
+- [ ] Test the '_one sass partial per core block_' setup
+
+## 2022-02-14
+- We made sure the editor enqueues the same sass partials as the front end. 
+- We will go forward assuming that we will have an individual sass partial file for each core block _only when we need to change it_.
+- We learned that `theme.json` has the final say in the style cascade, in both the front and the back end of the site. 
+
 ## 2022-02-11
 - [ ] Home page templates wrap the site title in an `<h1>` tag. All other page templates wrap the site title in a `<p>` tag.
   - Why? Because the home page typically doesn't have a discrete `h1`. All other pages do. Also, you are on the home page, so the site title is a logical `h1` when no other `h1` is on the page.
