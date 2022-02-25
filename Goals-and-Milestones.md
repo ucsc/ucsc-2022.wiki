@@ -6,7 +6,7 @@ The [official UCSC WordPress theme][2] will work with the new [WordPress block t
     - [X] Site title and main nav region
     - [X] Can be downloaded and installed by users
     - [X] Can be previewed by anyone with the correct link        
-- [ ] **b.2** - 2/11/2022: has all of the base styles configured (02/14/2022)
+- [ ] **b.2** - 2/11/2022: has all of the base styles configured (02/28/2022)
 - [ ] **b.3** - 3/4/2022: has all core blocks styled and working; *ready for users*; feedback capture **from users** is possible
 - [ ] **b.4** - 3/31/2022: has UCSC custom blocks styled and working; incorporates feedback from users
 - [ ] **b.5** sets *site editor* permissions appropriately; incorporates feedback from users
