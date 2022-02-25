@@ -1,8 +1,14 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## 2022-02-25
+- [ ] Further reduce the redundant template parts files since they are necessary for content areas
+- [X] CampusPress has our account info for the theme and plugins repo
+- CampusPress is still on WP 5.8.3. We need them to upgrade to 5.9 to support our theme.
+- [Initial performance test on CP network](https://webpagetest.org/result/220225_AiDcGM_F5W/) is disappointing. We're going to need a huge improvement or news and the homepage will have to live elsewhere. 
+
 ## 2022-02-16
-- [ ] Name the two stylesheets properly for their contexts
-- [ ] Test the '_one sass partial per core block_' setup
+- [X] Name the two stylesheets properly for their contexts (we were able to use just one sheet for both)
+- [X] Test the '_one sass partial per core block_' setup (this should work just fine)
 
 ## 2022-02-14
 - We made sure the editor enqueues the same sass partials as the front end. 
