@@ -24,8 +24,8 @@
 - [ ] embed
 - [ ] file
 - [ ] classic
-- [ ] gallery
-- [ ] group
+- [X] gallery
+- [X] group
 - [ ] heading
 - [ ] home-link
 - [ ] custom-html
