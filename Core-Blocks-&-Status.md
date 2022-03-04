@@ -3,11 +3,11 @@
 - [X] reusable-block (RK - custom per user/site; can't be tested)
 - [X] button (RK - training for this is necessary)
 - [X] buttons (RK)
-- [ ] calendar
-- [ ] categories
-- [ ] code
-- [ ] column
-- [ ] columns
+- [X] calendar
+- [X] categories
+- [X] code
+- [X] column
+- [X] columns
 - [ ] comment-author-avatar
 - [ ] comment-author-name
 - [ ] comment-content
