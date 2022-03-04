@@ -29,7 +29,7 @@
 - [ ] heading
 - [ ] home-link
 - [ ] custom-html
-- [ ] image
+- [X] image
 - [ ] latest-comments
 - [ ] latest-posts
 - [ ] list
