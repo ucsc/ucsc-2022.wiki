@@ -1,7 +1,10 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## 2022-03-02
+- [X] Rob: PR for setting site title and page titles
+
 ## 2022-02-25
-- [ ] Further reduce the redundant template parts files since they are necessary for content areas
+- [X] Further reduce the redundant template parts files since they aren't necessary for content areas
 - [X] CampusPress has our account info for the theme and plugins repo
 - CampusPress is still on WP 5.8.3. We need them to upgrade to 5.9 to support our theme.
 - [Initial performance test on CP network](https://webpagetest.org/result/220225_AiDcGM_F5W/) is disappointing. We're going to need a huge improvement or news and the homepage will have to live elsewhere. 
@@ -16,7 +19,7 @@ Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/t
 - We learned that `theme.json` has the final say in the style cascade, in both the front and the back end of the site. 
 
 ## 2022-02-11
-- [ ] Home page templates wrap the site title in an `<h1>` tag. All other page templates wrap the site title in a `<p>` tag.
+- [X] Home page templates wrap the site title in an `<h1>` tag. All other page templates wrap the site title in a `<p>` tag.
   - Why? Because the home page typically doesn't have a discrete `h1`. All other pages do. Also, you are on the home page, so the site title is a logical `h1` when no other `h1` is on the page.
   - In WCMS, we have the same problem. We opted for site titles *always* being in `<p>` tags. That means only home pages don't have a proper `h1` tag, and all sub pages do.
 
@@ -34,7 +37,7 @@ Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/t
 - Jason found an official way™ 😆 for [modifying block output in PHP before it is rendered](https://wpseek.com/function/render_block_core_site_title/). 
 
 ### Tasks
-- [ ] The other header template parts can also be refactored to remove redundant parts
+- [X] The other header template parts can also be refactored to remove redundant parts
 - [ ] Need a build script to create the installable theme folder 
 
 
@@ -53,7 +56,7 @@ Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/t
     - Save the release (Slack will be notified 🎉)
 
 ## 2022-01-31
-- [ ] **Pull content creation functions from theme**
+- [X] **Pull content creation functions from theme**
     - [ ] Include a `wordpress.xml` file _along with_ the theme that creates a couple of pages, posts, and menus, and puts them in the correct spots in the theme.
     - [ ] Treat this as a first-run experience for new theme users who may or may not be in CampusPress.
 
@@ -61,14 +64,17 @@ Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/t
 - [X] Automatic page "About this theme" (We're changing this)
 - [X] Shove footer to bottom
 - [X] Remove title from home page template
-- [ ] Gap in some flexed objects (menus in global header)
-- [ ] Walk through the front versus back end CSS.
+- [X] Gap in some flexed objects (menus in global header)
+- [X] Walk through the front versus back end CSS.
 
 ## 2022-01-26
 - [ ] Deployment strategy
 - [ ] Patterns workflow: how do we create/customize patterns for the block editor interface
 - [ ] Sample content (in a WordPress.xml file)
-- [ ] Individual block theming workflow
+- [X] Individual block theming workflow
+  - [ ] Add a folder for blocks
+  - [ ] One CSS/SCSS file for each block
+  - [ ] Enqueue block styles in `functions.php` once for each block, so WP knows which custom styles to load on a page. 
 - [ ] Capturing feedback from team and from users (web form -> GH issues AND structured issue creation)
 
 ## 2022-01-21
