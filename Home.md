@@ -2,6 +2,7 @@ Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/t
 
 ## 2022-03-02
 - [X] Rob: PR for setting site title and page titles
+- [ ] `.alignfull` class is shifted too far left
 
 ## 2022-02-25
 - [X] Further reduce the redundant template parts files since they aren't necessary for content areas
