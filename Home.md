@@ -1,5 +1,9 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## 2022-03-08
+- Reusable blocks are freaking crazy. They can be exported and imported (as json). Can we include them in the theme?
+  - Great for footers and headers and other repeated content.
+
 ## 2022-03-02
 - [X] Rob: PR for setting site title and page titles
 - [ ] `.alignfull` class is shifted too far left
