@@ -1,3 +1,5 @@
+[Reference for core blocks](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/).
+
 - [X] archives (RK)
 - [X] audio (RK)
 - [X] reusable-block (RK - custom per user/site; can't be tested)
