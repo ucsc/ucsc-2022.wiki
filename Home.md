@@ -1,5 +1,13 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## 2022-03-17
+- Individual story sharing to social: use a [plugin that modifies the core social links block](https://wordpress.org/plugins/social-sharing-block/). We'll table this for now and come back to it.
+- Breadcrumbs: using another plugin, [Hybrid Breadcrumbs](https://github.com/themehybrid/hybrid-breadcrumbs). Test to see if it will work with Truss.
+- Questions for the coming week:
+  - [ ] Should we cement multi-column layouts into the theme on listing pages like news front?
+  - [ ] Article layout and typography: line-length, image size (need docs for this)
+  - [ ] Site building and example for web users
+
 ## 2022-03-08
 - Reusable blocks are freaking crazy. They can be exported and imported (as json). Can we include them in the theme?
   - Great for footers and headers and other repeated content.
