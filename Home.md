@@ -6,7 +6,7 @@ Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/t
 - Questions for the coming week:
   - [ ] Should we cement multi-column layouts into the theme on listing pages like news front?
   - [ ] Article layout and typography: line-length, image size (need docs for this)
-  - [ ] Site building and example for web users
+  - [ ] Site building and example for web users group
 
 ## 2022-03-08
 - Reusable blocks are freaking crazy. They can be exported and imported (as json). Can we include them in the theme?
