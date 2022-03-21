@@ -1,5 +1,27 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## 2022-03-21
+
+### Deployment process
+1. Consider adding `build` directory to the repo and deploying from Github directly to the CampusPress Bitbucket repo.
+2. In theme directory, run `npm run build && composer install`
+3. Release `npm run release -- --release-as X.X.X-beta.X`
+    - Updates the CHANGELOG
+    - Bumps version in NPM package
+    - TODO: how to bump version in style.css?
+4. Bundle only required files and folders into a zip
+- [ ] Remember source must include `wp-blocks` directory
+
+### Custom fields for news articles
+1. `subtitle`
+2. `campus_message_to`
+3. `campus_message_from`
+
+### Upcoming
+- [ ] Custom fields solution for site init
+- [ ] Pagination links
+- [ ] Research theme [patterns](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-patterns/) we might consider.
+
 ## 2022-03-17
 - Individual story sharing to social: use a [plugin that modifies the core social links block](https://wordpress.org/plugins/social-sharing-block/). We'll table this for now and come back to it.
 - Breadcrumbs: using another plugin, [Hybrid Breadcrumbs](https://github.com/themehybrid/hybrid-breadcrumbs). Test to see if it will work with Truss.
