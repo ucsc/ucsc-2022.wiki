@@ -14,7 +14,7 @@ This will change. Our initial discussion resulted in several ideas.
 3. Bundle only required files and folders into a zip
     - Remember source must include `wp-blocks` directory
 
-Notes:
+#### Notes
  - Consider adding `build` directory to the repo and deploying from Github directly to the CampusPress Bitbucket repo.
  - We need to add pre-deploy testing and code formatting
 
