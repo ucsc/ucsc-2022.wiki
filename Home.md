@@ -12,7 +12,7 @@ This will change. Our initial discussion resulted in several ideas.
     - Bumps version in NPM package
     - TODO: how to bump version in style.css?
 3. Bundle only required files and folders into a zip
- - [ ] Remember source must include `wp-blocks` directory
+ - Remember source must include `wp-blocks` directory
 
 Notes:
  - Consider adding `build` directory to the repo and deploying from Github directly to the CampusPress Bitbucket repo.
