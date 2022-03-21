@@ -2,15 +2,21 @@ Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/t
 
 ## 2022-03-21
 
-### Deployment process
-1. Consider adding `build` directory to the repo and deploying from Github directly to the CampusPress Bitbucket repo.
-2. In theme directory, run `npm run build && composer install`
-3. Release `npm run release -- --release-as X.X.X-beta.X`
+### DRAFT deployment process
+
+This will change. Our initial discussion resulted in several ideas. 
+
+1. In theme directory, run `npm run build && composer install`
+2. Release `npm run release -- --release-as X.X.X-beta.X`
     - Updates the CHANGELOG
     - Bumps version in NPM package
     - TODO: how to bump version in style.css?
-4. Bundle only required files and folders into a zip
-- [ ] Remember source must include `wp-blocks` directory
+3. Bundle only required files and folders into a zip
+  - [ ] Remember source must include `wp-blocks` directory
+
+Notes:
+ - Consider adding `build` directory to the repo and deploying from Github directly to the CampusPress Bitbucket repo.
+ - We need to add pre-deploy testing and code formatting
 
 ### Custom fields for news articles
 1. `subtitle`
