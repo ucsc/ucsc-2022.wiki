@@ -8,8 +8,7 @@ Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/t
 1. [We cannot give site owners access to modify the theme](https://github.com/ucsc/theme-ucsc/issues/13) within the theme editor
 2. Modifying the output of Gutenberg blocks to match our semantic HTML structure requires filtering the block
 4. Still seeing pokey performance on CP WordPress sites. 
-5. We've found a nice, clean, scripted way to reliably generate the theme.zip folder required to make the theme portable.
-  - `wp-scripts plugin-zip`
+5. We've found a nice, clean, scripted way to reliably generate the theme.zip folder required to make the theme portable using `wp-scripts plugin-zip`
 6. Block Gap setup is seemingly fixed for now.
 
 ### Up next
