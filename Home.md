@@ -36,7 +36,7 @@ This will change. Our initial discussion resulted in several ideas.
  - Consider adding `build` directory to the repo and deploying from Github directly to the CampusPress Bitbucket repo.
  - We need to add pre-deploy testing and code formatting
 
-### Custom fields for news articles
+**Custom fields for news articles**
 1. `subtitle`
 2. `campus_message_to`
 3. `campus_message_from`
