@@ -1,5 +1,24 @@
 Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## 2022-03-24
+
+- Theme is on WordPress-DEV CP network. On prod next week.
+- So far, it looks good with UCSC custom plugin for directory.
+
+1. [We cannot give site owners access to modify the theme](https://github.com/ucsc/theme-ucsc/issues/13) within the theme editor
+2. Modifying the output of Gutenberg blocks to match our semantic HTML structure requires filtering the block
+4. Still seeing pokey performance on CP WordPress sites. 
+5. We've found a nice, clean, scripted way to reliably generate the theme.zip folder required to make the theme portable.
+  - `wp-scripts plugin-zip`
+6. Block Gap setup is seemingly fixed for now.
+
+### Up next
+
+- [ ] Pagination link styles
+- [ ] We need to use Advanced Custom Fields (available on CampusPress) to add meta data fields for news articles
+- [ ] RSS news block needs structural changes. It will get heavy use in the site
+
+
 ## 2022-03-21
 
 ### DRAFT deployment process
