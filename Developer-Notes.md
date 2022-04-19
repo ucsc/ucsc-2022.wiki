@@ -1,5 +1,18 @@
 A collection of links, code snippets, and documentation of things we've learned along the way.
 
+## Deployment looks like this.
+
+1. In theme directory, run `npm run build && composer install`
+2. Release `npm run release -- --release-as X.X.X-beta.X`
+   - Updates the CHANGELOG
+   - Bumps version in NPM package
+   - TODO: how to bump version in style.css?
+3. Run `npm run zip`
+
+- Added `build` directory to the repo and deploying from Github directly to the CampusPress Bitbucket repo.
+- We need to add pre-deploy testing and code formatting
+
+
 ## Helpful Links
 - [An Introduction to WordPress Block Themes](https://speckyboy.com/introduction-wordpress-block-themes/)
 - [How to Use The @wordpress/scripts Build Tool with Custom WordPress Blocks](https://javascriptforwp.com/wordpress-scripts-build-tool-tutorial/)
