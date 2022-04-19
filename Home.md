@@ -16,37 +16,25 @@ Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are
 
 ## 2022-04-06
 
-### Tasks
-
 - [x] Add subtitle field
 - [x] Release beta.5 on Friday.
-
-### Notes
+- [x] Looking at ways to limit the customization of buttons:
+  - [x] Border radius
+  - [x] Color themes: need to limit what is possible or have preconfigured styles
 
 - Released 1.0.0-beta.5. Beta 4 had a bug that we missed. Rather than undo what we did, we opted to release beta 5.
 - Beta 5 adds a subtitle field to posts and adds Advanced Custom Fields Pro as a dependency.
 - We are now in need of some testing. We might need to create a formal sprint to get testing setup.
 - We need automated testing to make sure the theme can be activated and that the front page returns HTML.
 - Local testing setup will be important too.
-
-We feel ready for pilot partners. There will be plenty of feedback and changes to come. Now is the time to get people in there and using the theme.
-
-Looking at ways to limit the customization of buttons:
-
-- [x] Border radius
-- [ ] Color themes: need to limit what is possible or have preconfigured styles
-
-Customization of block settings seems to be possible with a [similar mechanism to block content filtering](https://developer.wordpress.org/block-editor/reference-guides/filters/block-filters/).
+- We feel ready for pilot partners. There will be plenty of feedback and changes to come. Now is the time to get people in there and using the theme.
+- Customization of block settings seems to be possible with a [similar mechanism to block content filtering](https://developer.wordpress.org/block-editor/reference-guides/filters/block-filters/).
 
 ## 2022-03-28
-
-### Tasks for this week
 
 - [x] Pagination link styles
 - [x] Advanced Custom Fields (available on CampusPress) to add meta data field for news articles
 - [x] FIX: breadcrumbs show up in any loop of posts.
-
-### Notes
 
 - Advanced Custom Fields for news article metadata: **ACF Pro is a minimum requirement** because you can create blocks from ACF fields with the pro version. The user experience is better.
 - Still thinking about version bumping in various files when we do a release.
@@ -66,29 +54,13 @@ Customization of block settings seems to be possible with a [similar mechanism t
 
 ## 2022-03-21
 
-### Notes
-
-Deployment looks like this.
-
-1. In theme directory, run `npm run build && composer install`
-2. Release `npm run release -- --release-as X.X.X-beta.X`
-   - Updates the CHANGELOG
-   - Bumps version in NPM package
-   - TODO: how to bump version in style.css?
-3. Run `npm run zip`
-
-- Added `build` directory to the repo and deploying from Github directly to the CampusPress Bitbucket repo.
-- We need to add pre-deploy testing and code formatting
+- [x] Pagination links
 
 **Custom fields for news articles**
 
 1. `subtitle`
 2. `campus_message_to`
 3. `campus_message_from`
-
-### Tasks
-
-- [x] Pagination links
 
 ## 2022-03-17
 
