@@ -42,8 +42,6 @@ Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are
 
 ## 2022-03-24
 
-### Notes
-
 - Theme is on WordPress-DEV CP network. On prod next week.
 - So far, it looks good with UCSC custom plugin for directory.
 - [We cannot give site owners access to modify the theme](https://github.com/ucsc/theme-ucsc/issues/13) within the theme editor
@@ -104,23 +102,17 @@ Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are
 
 ## 2022-02-07
 
-### Notes
-
 - We've entered a re-factoring stage. Important to clean up in prep for the next phase.
 - Focus on sass files, templates, and linting sass, PHP, and HTML files.
 
 ## 2022-02-04
 
-### Notes
+- [x] The other header template parts can also be refactored to remove redundant parts
+- [x] Need a build script to create the installable theme folder
 
 - Release betas with standard-version: `standard-version --release-as 1.0.0-beta.V` where 'V' is the beta number.
 - Refactored the header files to pull out the campus page top region into a separate template part.
 - Jason found an official way™ 😆 for [modifying block output in PHP before it is rendered](https://wpseek.com/function/render_block_core_site_title/).
-
-### Tasks
-
-- [x] The other header template parts can also be refactored to remove redundant parts
-- [x] Need a build script to create the installable theme folder
 
 ## 2022-02-02
 
