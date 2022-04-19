@@ -1,4 +1,4 @@
-## Launch on WordPress v5.8 with Gutenberg plugin
+## 1. Launch on WordPress v5.8 with Gutenberg plugin
 
 Date: 2022-03-11
 
@@ -32,7 +32,7 @@ Some differences exist between the theme editor in v5.9 and the v5.8 configurati
 
 ****
 
-## Use one Google Analytics tracking code on every site
+## 2. Use one Google Analytics tracking code on every site
 
 Date: 2022-03-21
 
@@ -71,7 +71,7 @@ Universal Analytics tags will stop collecting site data in 2023. Google Analytic
 
 ****
 
-## Prevent theme editor access for site admins
+## 3. Prevent theme editor access for site admins
 
 Date: 2022-03-24
 
@@ -111,7 +111,7 @@ Site admins will not be allowed to use the theme editor until there is a mechani
 
 ****
 
-## Use Advanced Custom Fields Pro to add common post metadata fields
+## 4. Use Advanced Custom Fields Pro to add common post metadata fields
 
 Date: 2022-03-31
 
