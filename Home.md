@@ -1,5 +1,3 @@
-# Development Notes
-
 Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
 ## Week of 2022-04-18
