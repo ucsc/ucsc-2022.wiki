@@ -10,11 +10,7 @@ Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are
 
 ## Week of 2022-04-11
 
-## Tasks
-
 - [x] News front page structure: remove layout in the theme files
-
-## Notes
 
 - Styles for blocks allow for a one-click 
 
