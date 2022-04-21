@@ -2,8 +2,10 @@ Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are
 
 ## Week of 2022-04-18
 
-- Core functionality plugin is ready for CampusPress
+- Next theme release is a release candidate? We think so because the big breaking change this week is the last one we foresee.
+- Core functionality plugin is ready for CampusPress (sent to them on 2022-04-20)
   - Adds a "UCSC Site Manager" role that cannot administer themes.
+  - Moves shortcodes into the plugin and out of the theme.
 - [Block styles](https://richtabor.com/block-styles/) work well for creating packaged button configurations. What other blocks should we make styles for?
 - Beta.6 or RC.1 of the theme released this week.
 - Need to configure a template site in CP that can be cloned to create new sites.
