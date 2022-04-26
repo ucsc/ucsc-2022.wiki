@@ -1,5 +1,13 @@
 Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## Week of 2022-04-26
+
+- Doing a walkthrough on Monday May 2 with Program Leadership and Jason.
+- This week and next should be about stabilization and cleaning up template files.
+- Need to lock blocks we don't want site managers to edit.
+- Need to give site managers the `edit_theme_options` capability so they can manage menus.
+- Need to fix the SVG logos situation. Rob maybe has a solution.
+
 ## Week of 2022-04-18
 
 - Next theme release is a release candidate? We think so because the big breaking change this week is the last one we foresee.
