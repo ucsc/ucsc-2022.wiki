@@ -14,9 +14,18 @@ A collection of links, code snippets, and documentation of things we've learned 
 
 
 ## Helpful Links
+
+### Block Patterns
+- [Block Patterns Documentation](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-patterns/)
+ 
+### Block Styles
+- [FSE: Global Style Variations](https://fullsiteediting.com/lessons/global-style-variations/)
+- [Block Styles Documentation](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-styles/) 
+
+### Building Block Themes
+
 - [An Introduction to WordPress Block Themes](https://speckyboy.com/introduction-wordpress-block-themes/)
 - [How to Use The @wordpress/scripts Build Tool with Custom WordPress Blocks](https://javascriptforwp.com/wordpress-scripts-build-tool-tutorial/)
-- [Core Blocks Reference](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/)
 
 ## WordPress/PHP code formatting for VS Code
 
@@ -28,7 +37,7 @@ A collection of links, code snippets, and documentation of things we've learned 
 
 ````json
 "phpcs.enable": true,
-"phpcs.executablePath": "/path/to/.composer/vendor/bin/phpcs",
+"phpcs.executablePath": "./vendor/bin/phpcs",
 "phpcs.standard": "WordPress",
 "phpcs.showWarnings": true,
 "phpcs.composerJsonPath": "composer.json",
