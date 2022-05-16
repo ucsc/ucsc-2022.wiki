@@ -18,9 +18,9 @@ A collection of links, code snippets, and documentation of things we've learned 
 ### Block Patterns
 - [Block Patterns Documentation](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-patterns/)
  
-### Block Styles
-- [FSE: Global Style Variations](https://fullsiteediting.com/lessons/global-style-variations/)
+### Styles (block and theme)
 - [Block Styles Documentation](https://developer.wordpress.org/block-editor/reference-guides/block-api/block-styles/) 
+- [FSE: Global Style Variations](https://fullsiteediting.com/lessons/global-style-variations/)
 
 ### Building Block Themes
 
