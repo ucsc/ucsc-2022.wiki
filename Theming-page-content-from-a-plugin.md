@@ -51,11 +51,14 @@ Note: you must complete all content filtering prior to calling `get_header()` or
  * @package ucsc-plugin
  */
 
+//
 // Your plugin logic and processing
-// all put into 1-2 content variables:
+// output into 1-2 variables:
 //
 // $page_title = The title of your page
 // $page_content = The content you want to appear on the page
+//
+
 
 // Filter 'the_title' WordPress variable for use in 'content-plugin.php'
 add_filter('the_title', $page_title);
