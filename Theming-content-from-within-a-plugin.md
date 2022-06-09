@@ -1,6 +1,4 @@
-# How to use this theme from within a plugin
-
-If a developer is working on a  `.php` based plugin, the following should be built into the plugin in order to render a themed page. This document assumes you need to render a themed web page using your plugin.
+This document assumes you need to render a themed web page using your plugin. If you are working on a `.php` based plugin, the following should be built into the plugin in order to render a themed page. 
 
 ## Call proper theme template files
 
