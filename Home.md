@@ -1,6 +1,7 @@
 Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
 ## Week of 2022-06-13
+- Jason created [a starter plugin](https://github.com/ucsc/ucsc-wordpress-starter-plugin) that integrates with our block theme.
 - CampusPress will update to WP 6.0 in June.
 - We will disable Gutenberg network-wide and adopt 6.0 core.
   - Need to disable Gutenberg on all sites manually?
