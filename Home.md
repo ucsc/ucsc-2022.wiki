@@ -2,7 +2,7 @@ Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are
 
 ## Week of 2022-06-13
 - Jason setup a [default feedback form](https://github.com/ucsc/ucsc-2022/issues/51).
-  - We shold set this up in the site template so every site has it by default at `/feedback/`
+  - We should set this up in the site template so every site has it by default at `/feedback/`.
 - Jason created [a starter plugin](https://github.com/ucsc/ucsc-wordpress-starter-plugin) that integrates with our block theme.
 - CampusPress will update to WP 6.0 in June.
 - We will disable Gutenberg network-wide and adopt 6.0 core.
