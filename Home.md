@@ -1,5 +1,10 @@
 Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## Week of 2022-06-13
+- CampusPress will update to WP 6.0 in June.
+- We will disable Gutenberg network-wide and adopt 6.0 core.
+  - Need to disable Gutenberg on all sites manually?
+
 ## Week of 2022-04-26
 
 - Doing a walkthrough on Monday May 2 with Program Leadership and Jason.
