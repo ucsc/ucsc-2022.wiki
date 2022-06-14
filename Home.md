@@ -4,6 +4,9 @@ Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are
 - CampusPress will update to WP 6.0 in June.
 - We will disable Gutenberg network-wide and adopt 6.0 core.
   - Need to disable Gutenberg on all sites manually?
+- Gutenberg 13.4.0 and WP 5.8.4 break navigation in the site editor.
+  - Can't save menu changes
+  - All navigation blocks get reset
 
 ## Week of 2022-04-26
 
