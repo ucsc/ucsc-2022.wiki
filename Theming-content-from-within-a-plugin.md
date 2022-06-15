@@ -1,4 +1,6 @@
-This document assumes you need to render a themed web page using your plugin. If you are working on a `.php` based plugin, the following should be built into the plugin in order to render a themed page. 
+This document assumes you need to render a themed web page using your plugin. If you are working on a `.php` based plugin, the following should be built into the plugin in order to render a themed page.
+
+UC Santa Cruz has created a [starter plugin](https://github.com/ucsc/ucsc-wordpress-starter-plugin) based on these instructions that can be [forked](https://github.com/ucsc/ucsc-wordpress-starter-plugin/fork) and used as the base code for plugin development.
 
 ## Call proper theme template files
 
