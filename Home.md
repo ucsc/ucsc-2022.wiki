@@ -1,5 +1,10 @@
 Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## Week of 2022-06-20
+- [Whistleblower site](https://whistleblowerv2.wordpress.ucsc.edu/), migrated by students.
+  - Used theme editor to modify front page template. YIKES
+  - We need to configure template site to have a front page already (with Reading settings set for static front page)
+
 ## Week of 2022-06-13
 - Jason setup a [default feedback form](https://github.com/ucsc/ucsc-2022/issues/51).
   - We should set this up in the site template so every site has it by default at `/feedback/`.
