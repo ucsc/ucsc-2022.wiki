@@ -1,5 +1,8 @@
 Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are here](https://github.com/ucsc/theme-ucsc/wiki/Goals-and-Milestones).
 
+## Week of 2022-07-05
+- CampusPress to update the network to WP 6.0 on 7/5.
+
 ## Week of 2022-06-20
 - [Whistleblower site](https://whistleblowerv2.wordpress.ucsc.edu/), migrated by students.
   - Used theme editor to modify front page template. YIKES
