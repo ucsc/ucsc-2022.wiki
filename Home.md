@@ -2,6 +2,8 @@ Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are
 
 ## Week of 2022-07-05
 - CampusPress to update the network to WP 6.0 on 7/5.
+- We can remove the Gutenberg plugin as an installed dependency in our dev environments.
+- Rob working on a nomenclature for theme classes.
 
 ## Week of 2022-06-20
 - [Whistleblower site](https://whistleblowerv2.wordpress.ucsc.edu/), migrated by students.
