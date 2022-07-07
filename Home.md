@@ -4,6 +4,9 @@ Contributors meet twice weekly. Meeting notes are below. [Goals & milestones are
 - CampusPress to update the network to WP 6.0 on 7/5.
 - We can remove the Gutenberg plugin as an installed dependency in our dev environments.
 - Rob working on a nomenclature for theme classes.
+- Specification for a theme setting for site subtitle:
+  - An admin dashboard form with two fields: text to input the subtitle and a boolean control to show or hide the subtitle.
+  - Logic in the filter we used in the site-title block to show the subtitle if the boolean switch is true.
 
 ## Week of 2022-06-20
 - [Whistleblower site](https://whistleblowerv2.wordpress.ucsc.edu/), migrated by students.
