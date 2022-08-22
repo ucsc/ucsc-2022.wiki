@@ -8,19 +8,20 @@ Once a user decides they need to create a form, e.g., a "Feedback" form, they wi
 
 Once a user creates a form, they must enter the **Style** section of the **Forms** menu in the WordPress Dashboard.
 
-[insert screenshot]
+![formidible-admin](https://user-images.githubusercontent.com/1000543/186024401-76d4cb95-6dd3-4001-a11d-5449f1eff49a.png)
 
 #### Edit Styles
 
 Once in the **Style** admin area, make sure you are also in the **Edit Styles** section. If the "UCSC Style" does not exist, click the "New Style" button and create "UCSC Style". Finally, click the blue "Update" button at the top right of the screen.
 
-[insert screenshot]
+![Formidable-edit-styles](https://user-images.githubusercontent.com/1000543/186024509-99e1cc71-1c4d-410e-a533-f1a3732e73b9.png)
+
 
 #### Manage Styles
 
 Next, enter the **Manage Styles** admin area and make sure your form is assigned the "UCSC Style" template. Be sure to click the blue "Update" button if you change the assigned style template.
 
-[insert screenshot]
+![formidable-manage-styles](https://user-images.githubusercontent.com/1000543/186024598-38cfc824-0a08-4f85-98f5-576cc1f8d231.png)
 
 #### Import Styles
 
