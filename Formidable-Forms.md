@@ -16,13 +16,13 @@ Once in the **Style** admin area, make sure you are also in the **Edit Styles** 
 
 ![Formidable-edit-styles](https://user-images.githubusercontent.com/1000543/186024509-99e1cc71-1c4d-410e-a533-f1a3732e73b9.png)
 
-
 #### Manage Styles
 
 Next, enter the **Manage Styles** admin area and make sure your form is assigned the "UCSC Style" template. Be sure to click the blue "Update" button if you change the assigned style template.
 
 ![formidable-manage-styles](https://user-images.githubusercontent.com/1000543/186024598-38cfc824-0a08-4f85-98f5-576cc1f8d231.png)
 
-#### Import Styles
+#### Import Styles (potentially/optional)
 
-It may also be possible to import the "UCSC Style" via XML.
+Notes:
+It may also be possible to import the "UCSC Style" via XML. The idea is to develop a "starter form", e.g., **Feedback** in a Dev site and create the "UCSC Styles" template to apply to it. Once it's developed, export both the form and the style as an `.xml` file. Include the `.xml` with the new site's setup files.
