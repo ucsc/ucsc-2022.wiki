@@ -44,6 +44,8 @@ This new file is where we will define the scripts to be run on different file ty
 
 `touch lint-staged.config.js`
 
+This will create an empty `js` file. Open it in your code editor and paste the sample code below:
+
 ```js
 module.exports = {
  '*.{css,scss,md}': ['npm run prettier-fix'],
@@ -65,4 +67,4 @@ Now, let's go back to our `pre-commit` hook at `.husky/pre-commit` and edit it s
 npx lint-staged
 ```
 
-Once this is saved, added and committed, each time a developer issues a commit and associated message the Husky hook will fire and run the lint-staged scripts on the staged files. Again, depending upon the configuration of the scripts, they can be set to automatically fix errors and continue or to identify errors with a warning and fail, giving the developer the opportunity to fix them theirselves.
+Once this is saved, added and committed, each time a developer issues a commit and associated message, the Husky hook will fire and run the lint-staged scripts on the staged files. Again, depending upon the configuration of the scripts, they can be set to automatically fix errors and continue or to identify errors with a warning and fail, giving the developer the opportunity to fix them theirselves.
