@@ -34,7 +34,7 @@ There should now be a new file in `.husky/pre-commit` that looks similar to this
 npm test
 ```
 
-Once this hook is created, anytime a developer issues a `git commit -m "my cool commit message"` command, the `pre-commit` hook will run first. At this point it will run our dummy script `npm test`.
+Once this hook is created, anytime a developer issues a `git commit -m "my cool commit message"` command, the `pre-commit` hook will run first. It can be configured to "fail" or to "fix." The current setup leans toward "fix." At this point it will run our dummy script `npm test`. But again, we'll fix this.
 
 #### lint-staged setup
 
@@ -48,8 +48,21 @@ This new file is where we will define the scripts to be run on different file ty
 module.exports = {
  '*.{css,scss,md}': ['npm run prettier-fix'],
  '*.js': ['eslint --fix', 'prettier --write'],
- '*.{php}': ['composer lint-fix']
+ '*.php': ['composer lint-fix']
 };
 ```
 
 The lint-staged config file is used to run scripts on staged files. As described above, both `package.json` scripts and command line scripts can be run. In this example, `css, scss, and md` files are run against a `package.json` script called `prettier-fix`, the `js` files are run against both eslint and prettier via their own cli commands, and `php` files are run against a `composer` script that invokes PHPCodeSniffer.
+
+#### Edit Husky pre-commit hook
+
+Now, let's go back to our `pre-commit` hook at `.husky/pre-commit` and edit it so it looks like this:
+
+```sh
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+npx lint-staged
+```
+
+Once this is saved, added and committed, each time a developer issues a commit and associated message the Husky hook will fire and run the lint-staged scripts on the staged files. Again, depending upon the configuration of the scripts, they can be set to automatically fix errors and continue or to identify errors with a warning and fail, giving the developer the opportunity to fix them theirselves.
