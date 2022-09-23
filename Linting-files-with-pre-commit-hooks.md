@@ -1,6 +1,6 @@
 ## Leveraging git hooks with Husky and Lint-staged
 
-Using [Husky](https://typicode.github.io/husky/#/) and [lint-staged](https://github.com/okonet/lint-staged), we can automatically lint our files when we make a commit. If our code is not up to snuff, we will not be able to commit until it's fixed. This will ensure we are all on the same page in terms of codeing standards and Best Practices.
+Using [Husky](https://typicode.github.io/husky/#/) and [lint-staged](https://github.com/okonet/lint-staged), we can automatically lint our files when we make a commit. If our code is not up to snuff, we will not be able to commit until it's fixed. This will ensure we are all on the same page in terms of coding standards and Best Practices.
 
 For WordPress development, we utilize the [WordPress Coding Standards](https://packagist.org/packages/wp-coding-standards/wpcs) and have several scripts in our `package.json` that leverage its utility. Using Husky and lint-staged we can run linting scripts against staged files _only_. Additionally, popular linters like Prettier and ESLint can also be run against staged files.
 
