@@ -4,15 +4,15 @@ Using [Husky](https://typicode.github.io/husky/#/) and [lint-staged](https://git
 
 For WordPress development, we utilize the [WordPress Coding Standards](https://packagist.org/packages/wp-coding-standards/wpcs) and have several scripts in our `package.json` that leverage its utility. Using Husky and lint-staged we can run linting scripts against staged files _only_. Additionally, popular linters like Prettier and ESLint can also be run against staged files.
 
-### Add new devDependencies and initialize
+### Add new dev dependencies and initialize
 
-Let's add some new dev dependencies to our `package.json`. Note, [Prettier](https://prettier.io/) and [ESLint](https://eslint.org/) are optional but helpful.
+Let's add some new dev dependencies to our `package.json`.
 
 ```bash
-npm install --save-dev husky lint-staged prettier eslint
+npm install --save-dev husky lint-staged
 ```
 
-Once these are installed we need to do some initializing and c onfiguring.
+Once these are installed we need to do some initializing and configuring.
 
 #### husky-init
 
