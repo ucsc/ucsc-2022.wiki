@@ -4,6 +4,8 @@ Using [Husky](https://typicode.github.io/husky/#/) and [lint-staged](https://git
 
 For WordPress development, we utilize the [WordPress Coding Standards](https://packagist.org/packages/wp-coding-standards/wpcs) and have several scripts in our `package.json` that leverage its utility. Using Husky and lint-staged we can run linting scripts against staged files _only_. Additionally, popular linters like Prettier and ESLint can also be run against staged files.
 
+(_Note: These instructions are included here as a reference and will not be necessary if cloning the repo directly and running `npm install`, as the repo has already been configured to install this setup automatically. This reference is here should we ever need to set this up again._)
+
 ### Add new dev dependencies and initialize
 
 Let's add some new dev dependencies to our `package.json`.
@@ -16,9 +18,9 @@ Once these are installed we need to do some initializing and configuring.
 
 #### husky-init
 
-`husky-init` is a one-time command to quickly initialize a project with Husky. It will create a new `.husky/` directory that will handle git hooks. This script should already be added to the `package.json` file so that it will automatically run upon the `npm install` command; however, if not running `npx husky-init` will take care of this for you.
+`husky-init` is a one-time command to quickly initialize a project with Husky. It will create a new `.husky/` directory that will handle git hooks. This script has been added to the `package.json` file so that it will automatically run upon the `npm install` command; however, if not running `npx husky-init` will take care of this for you.
 
-We will now create our test hook to interact with `lint-staged`.
+We will now create a `pre-commit` hook to interact with `lint-staged`. The command below will add the `test` script that we have previously defined in our `package.json` to the hook.
 
 ```sh
 npx husky add .husky/pre-commit "npm test"
@@ -34,7 +36,7 @@ There should now be a new file in `.husky/pre-commit` that looks similar to this
 npm test
 ```
 
-Once this hook is created, anytime a developer issues a `git commit -m "my cool commit message"` command, the `pre-commit` hook will run first. It can be configured to "fail" or to "fix." The current setup leans toward "fix." At this point it will run our dummy script `npm test`.
+Once this hook is created, anytime a developer issues a `git commit -m "my cool commit message"` command, the `pre-commit` hook will run first. It can be configured to "fail" or to "fix." The current setup leans toward "fail." At this point it will run our dummy script `npm test`.
 
 #### lint-staged setup
 
