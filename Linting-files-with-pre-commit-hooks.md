@@ -2,7 +2,9 @@
 
 Using [Husky](https://typicode.github.io/husky/#/) and [lint-staged](https://github.com/okonet/lint-staged), we can automatically lint our files when we make a commit. If our code is not up to snuff, we will not be able to commit until it's fixed. This will ensure we are all on the same page in terms of coding standards and Best Practices.
 
-For WordPress development, we utilize the [WordPress Coding Standards](https://packagist.org/packages/wp-coding-standards/wpcs) and have several scripts in our `package.json` that leverage its utility. Using Husky and lint-staged we can run linting scripts against staged files _only_. Additionally, popular linters like Prettier and ESLint can also be run against staged files.
+For WordPress development, we utilize the [WordPress Coding Standards](https://packagist.org/packages/wp-coding-standards/wpcs) and have several scripts in our `package.json` that leverage its utility. Using Husky and lint-staged we can run linting scripts against staged files _only_. Additionally, popular linters like [Prettier](https://prettier.io/) and [ESLint](https://eslint.org/) can also be run against staged files.
+
+Our repo uses Prettier in conjunction with [`@wordpress/prettier-config`](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-prettier-config/) which enforces WordPress development standards with Prettier.
 
 (_Note: These instructions are included here as a reference and will not be necessary if cloning the repo directly and running `npm install`, as the repo has already been configured to install this setup automatically. This reference is here should we ever need to set this up again._)
 
@@ -11,7 +13,7 @@ For WordPress development, we utilize the [WordPress Coding Standards](https://p
 Let's add some new dev dependencies to our `package.json`.
 
 ```bash
-npm install --save-dev husky lint-staged
+npm install --save-dev husky lint-staged prettier @wordpress/perttier-config
 ```
 
 Once these are installed we need to do some initializing and configuring.
@@ -50,13 +52,14 @@ This will create an empty `js` file. Open it in your code editor and paste the c
 
 ```js
 module.exports = {
-    '*.{css,scss}': 'npm run lint-style',
+    '*.{css,scss}': 'npm run prettier:write',
     '*.js': 'npm run format',
-    '*.php': 'npm run lint-php',
-};
+    '*.php': 'composer lint-fix',
 };
 ```
 
-The lint-staged config file is used to run scripts on staged files. As described above, both `package.json` scripts and command line scripts can be run. In this example, `css and scss` files are run against a `package.json` script called `lint-style`, the `js` files are run against both eslint and prettier via their own cli commands, and `php` files are run against a `composer` script that invokes PHPCodeSniffer.
+The lint-staged config file is used to run scripts on staged files. As described above, both `package.json` scripts and command line scripts can be run. In this example, `css and scss` files are run against a `package.json` script called `prettier:write`, which invokes the Prettier fix; the `js` files are run against the `wp-scripts format` script, which invokes javascript and yaml fix; and `php` files are run against a `composer` script that invokes PHPCodeSniffer fix.
 
-Now, each time a developer issues a commit and associated message, the Husky hook will fire and run the lint-staged scripts on the staged files. Again, depending upon the configuration of the scripts, they can be set to automatically fix errors and continue or to identify errors with a warning and fail, giving the developer the opportunity to fix them theirselves.
+Now, each time a developer issues a commit and associated message, the Husky hook will fire and run the lint-staged scripts on the staged files.
+
+Again, depending upon the configuration of the scripts, they can be set to automatically fix errors and continue or to identify errors with a warning and fail, giving the developer the opportunity to fix them theirselves.
