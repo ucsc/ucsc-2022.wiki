@@ -3,7 +3,7 @@ A collection of links, code snippets, and documentation of things we've learned 
 ## Deployment looks like this.
 
 1. In theme directory, run `npm run build && composer install`
-2. Release `npm run release -- --release-as X.X.X-beta.X`
+2. Release `npm run release`
    - Updates the CHANGELOG
    - Bumps version in NPM package
    - TODO: how to bump version in style.css?
