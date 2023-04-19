@@ -13,5 +13,10 @@ This is the workflow for releasing the theme to CampusPress and affiliated Panth
     1. Feedback in comments on the post, or in WPLT Monday meeting.
     2. Go or no-go decision from the WPLT to release to PROD or hold and revise.
     3. No-go decision pushes release into the following week.
-5. **Go** decision: Web Team creates a pull request to merge the release to wordpress.ucsc.edu network on **Tuesday, between 4pm and 5pm**.
-    1. CampusPress will merge code between 5pm Pacific on Tuesdays and 6am Wednesday, which is an *established* ITS maintenance window.
+5. **Go** decision:
+    1. Web Team creates a pull request to merge the release to wordpress.ucsc.edu network on **Tuesday, between 4pm and 5pm**.
+    2. CampusPress will merge code between 5pm Pacific on Tuesdays and 6am Wednesday, which is an *established* ITS maintenance window.
+
+### Notes
+1. WordPress site owners should be notified of theme updates and changes _and given enough time_ to test their sites (or a reasonable facsimile) on the DEV network.
+2. The current workflow focuses on providing WPLT with enough time to test. We should probably move the production deployment day to Thursday so site owners have 3–4 days to test and raise issues. 
